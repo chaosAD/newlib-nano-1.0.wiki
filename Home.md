@@ -2,7 +2,7 @@
 I faced a number of hurdles. At the moment, it is still unsuccessful.
 
 # Building Newlib Nano under MinGW32
-You will need arm-none-eabi-gcc toolchain to cross-compile. To build, [type](https://balau82.wordpress.com/2010/12/16/using-newlib-in-arm-bare-metal-programs/):
+You will need `arm-none-eabi-gcc` toolchain to cross-compile. To build, [type](https://balau82.wordpress.com/2010/12/16/using-newlib-in-arm-bare-metal-programs/):
 
     > ./configure --target arm-none-eabi --disable-newlib-supplied-syscalls
     > make
