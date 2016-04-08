@@ -10,4 +10,4 @@ You will need `arm-none-eabi-gcc` toolchain to cross-compile. To build, [type](h
 On my system, it fails running shell script in `./etc/Makefile`. On line 66, change `all: info` to `info` to avoid building the documents. Anyway, they are not important.
 
 # Problem
-At some point of building, it fails again presumably at some shell scripting again :-(
+At some point of building, it fails again presumably at some shell scripting once more :-(
